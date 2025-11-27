@@ -1,0 +1,149 @@
+[
+  {
+    "studentId": "G001",
+    "name": "Fiona Clark",
+    "age": 24,
+    "studentType": "GraduateStudent",
+    "grades": [],
+    "courses": [
+      {
+        "courseCode": "CS502",
+        "courseName": "Advanced Algorithms",
+        "credits": 3,
+        "score": 96
+      },
+      {
+        "courseCode": "CS601",
+        "courseName": "Machine Learning",
+        "credits": 4,
+        "score": 94
+      }
+    ]
+  },
+  {
+    "studentId": "U001",
+    "name": "Diana Prince",
+    "age": 20,
+    "studentType": "UndergraduateStudent",
+    "grades": [],
+    "courses": [
+      {
+        "courseCode": "CS101",
+        "courseName": "Introduction to Programming",
+        "credits": 3,
+        "score": 95
+      },
+      {
+        "courseCode": "MATH201",
+        "courseName": "Calculus I",
+        "credits": 4,
+        "score": 91
+      },
+      {
+        "courseCode": "PHYS150",
+        "courseName": "Physics I",
+        "credits": 4,
+        "score": 88
+      }
+    ]
+  },
+  {
+    "studentId": "S003",
+    "name": "Charlie Brown",
+    "age": 19,
+    "studentType": "UndergraduateStudent",
+    "grades": [],
+    "courses": [
+      {
+        "courseCode": "CS101",
+        "courseName": "Introduction to Programming",
+        "credits": 3,
+        "score": 88
+      },
+      {
+        "courseCode": "MATH201",
+        "courseName": "Calculus I",
+        "credits": 4,
+        "score": 92
+      },
+      {
+        "courseCode": "ENG102",
+        "courseName": "English Composition",
+        "credits": 3,
+        "score": 85
+      }
+    ]
+  },
+  {
+    "studentId": "G002",
+    "name": "George Miller",
+    "age": 26,
+    "studentType": "GraduateStudent",
+    "grades": [],
+    "courses": [
+      {
+        "courseCode": "CS502",
+        "courseName": "Advanced Algorithms",
+        "credits": 3,
+        "score": 87
+      },
+      {
+        "courseCode": "CS601",
+        "courseName": "Machine Learning",
+        "credits": 4,
+        "score": 90
+      }
+    ]
+  },
+  {
+    "studentId": "U002",
+    "name": "Ethan Hunt",
+    "age": 22,
+    "studentType": "UndergraduateStudent",
+    "grades": [],
+    "courses": [
+      {
+        "courseCode": "CS101",
+        "courseName": "Introduction to Programming",
+        "credits": 3,
+        "score": 78
+      },
+      {
+        "courseCode": "ENG102",
+        "courseName": "English Composition",
+        "credits": 3,
+        "score": 82
+      },
+      {
+        "courseCode": "PHYS150",
+        "courseName": "Physics I",
+        "credits": 4,
+        "score": 75
+      }
+    ]
+  },
+  {
+    "studentId": "S001",
+    "name": "Alice Johnson",
+    "age": 20,
+    "studentType": "UndergraduateStudent",
+    "grades": [
+      85,
+      92,
+      78
+    ],
+    "courses": []
+  },
+  {
+    "studentId": "S002",
+    "name": "Bob Smith",
+    "age": 21,
+    "studentType": "UndergraduateStudent",
+    "grades": [
+      90,
+      88,
+      95
+    ],
+    "courses": []
+  }
+]
